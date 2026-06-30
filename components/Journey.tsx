@@ -8,7 +8,7 @@ export default function JourneySection() {
       <Reveal className="mx-auto grid max-w-[1440px] grid-cols-1 gap-9 px-5 py-8 md:grid-cols-2 md:gap-10 md:px-20 md:py-[60px]">
         <div className="flex flex-col">
           <Link
-            href="/gallery"
+            href="/journey/rias-journey-from-childhood-to-adulthood-through-the-lens-of-happiness"
             className="group relative block h-[360px] w-full cursor-pointer overflow-hidden"
           >
             <Image
@@ -33,7 +33,7 @@ export default function JourneySection() {
 
         <div className="flex flex-col">
           <Link
-            href="/gallery"
+            href="/journey/engagement-to-wedding"
             className="group relative block h-[360px] w-full cursor-pointer overflow-hidden"
           >
             <Image

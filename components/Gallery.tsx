@@ -42,17 +42,17 @@ const btnClass =
 export default function Gallery() {
   return (
     <section className="relative z-[3] bg-white py-16" id="gallery">
-      <Reveal className="mx-auto max-w-[1100px] px-6">
-        <div className="mb-12 text-center">
+      <div className="mx-auto max-w-[1100px] px-6">
+        <Reveal className="mb-12 text-center">
           <h2 className="mb-0 text-[clamp(2rem,4vw,3rem)] font-semibold">
             Ria and Prabhu&apos;s Wedding
           </h2>
           <p className="text-[1rem] text-muted">
             Explore Ria and Prabhu&apos;s wedding image gallery.
           </p>
-        </div>
+        </Reveal>
 
-        <div className="mx-auto grid max-w-[1000px] grid-cols-2 gap-10 max-[720px]:grid-cols-1">
+        <Reveal className="mx-auto grid max-w-[1000px] grid-cols-2 gap-10 max-[720px]:grid-cols-1">
           {photos.map((src, i) => (
             <div
               className="relative aspect-[4/5] overflow-hidden rounded-[2px] bg-[#f0f0f0]"
@@ -67,9 +67,9 @@ export default function Gallery() {
               />
             </div>
           ))}
-        </div>
+        </Reveal>
 
-        <div className="mt-14 grid gap-10">
+        <Reveal className="mt-14 grid gap-10">
           <div>
             <h3 className="mb-[1.1rem] text-center text-[0.9rem] font-semibold uppercase tracking-[0.12em] text-muted">
               Photo Galleries
@@ -123,9 +123,9 @@ export default function Gallery() {
               </a>
             </div>
           </div>
-        </div>
+        </Reveal>
 
-        <p className="mt-12 text-center text-[0.95rem] text-muted">
+        <Reveal className="mt-12 text-center text-[0.95rem] text-muted">
           Full galleries by{" "}
           <a
             href="https://rebeccayalephotography.com/"
@@ -144,8 +144,8 @@ export default function Gallery() {
           >
             Miguel Garcia – Timeless Wedding Videography
           </a>
-        </p>
-      </Reveal>
+        </Reveal>
+      </div>
     </section>
   );
 }
