@@ -20,6 +20,8 @@ type Journey = {
   title: string;
   intro: string;
   heroImage?: string;
+  heroAspect?: string;
+  heroFull?: boolean;
   photos?: string[];
   categories?: Category[];
 };
@@ -66,11 +68,36 @@ const journeys: Record<string, Journey> = {
       { name: "Special moments", photos: imgs("special", 12), cols: 4 },
     ],
   },
-  "engagement-to-wedding": {
+  "rias-journey-from-engagement-to-wedding-day": {
     title: "Ria's Journey: From Engagement to Wedding Day",
     intro:
-      "Follow Ria and Prabhu's story from the joyful engagement to their beautiful wedding day — a celebration of love, family, and a lifetime of memories yet to come.",
-    photos: imgs("wedding", 4),
+      "Click above picture for more stories and gallery images. Follow Ria Bhatia's life story since she got engaged to her Wedding Day. Join us on this heartwarming journey filled with memories and love.",
+    heroImage: "/images/blog2.png",
+    heroFull: true,
+    categories: [
+      {
+        name: "Engagement",
+        photos: imgs("engagement", 6),
+        cols: 2,
+        aspect: "aspect-[1/1]",
+      },
+      {
+        name: "Engagement Party",
+        photos: imgs("prewedding", 4),
+        cols: 2,
+        aspect: "aspect-[1/1]",
+      },
+      {
+        name: "Sangeet",
+        photos: [
+          ...imgs("wedding", 4),
+          "/images/friends1.png",
+          "/images/sanget.png",
+        ],
+        cols: 3,
+      },
+      
+    ],
   },
 };
 
@@ -102,26 +129,41 @@ export default async function JourneyPage({
               </p>
             </div>
 
-            {data.heroImage && (
-              <div className="mx-auto mb-14 max-w-[820px]">
-                <div className="relative aspect-[3/2] w-full overflow-hidden rounded-xl">
+            {data.heroImage &&
+              (data.heroFull ? (
+                <div className="mx-auto mb-14 max-w-[420px]">
                   <Image
                     src={data.heroImage}
                     alt={data.title}
-                    fill
-                    sizes="820px"
-                    className="object-cover"
+                    width={656}
+                    height={1094}
+                    sizes="420px"
+                    className="h-auto w-full rounded-xl"
                     priority
                   />
                 </div>
-              </div>
-            )}
+              ) : (
+                <div className="mx-auto mb-14 max-w-[820px]">
+                  <div
+                    className={`relative ${data.heroAspect ?? "aspect-[3/2]"} w-full overflow-hidden rounded-xl`}
+                  >
+                    <Image
+                      src={data.heroImage}
+                      alt={data.title}
+                      fill
+                      sizes="820px"
+                      className="object-cover"
+                      priority
+                    />
+                  </div>
+                </div>
+              ))}
 
             {data.categories ? (
               <div className="space-y-16">
                 {data.categories.map((cat) => (
                   <Reveal key={cat.name}>
-                    <h2 className="mb-6 text-center text-[clamp(1.4rem,2.5vw,2rem)] font-semibold">
+                    <h2 className="mb-6 text-center text-[clamp(1.7rem,3vw,2.6rem)] font-semibold">
                       {cat.name}
                     </h2>
                     <PhotoGrid

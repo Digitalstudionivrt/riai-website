@@ -33,7 +33,7 @@ export default function JourneySection() {
 
         <div className="flex flex-col">
           <Link
-            href="/journey/engagement-to-wedding"
+            href="/journey/rias-journey-from-engagement-to-wedding-day"
             className="group relative block h-[360px] w-full cursor-pointer overflow-hidden"
           >
             <Image
