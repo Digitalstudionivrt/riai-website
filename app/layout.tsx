@@ -24,6 +24,16 @@ export const metadata: Metadata = {
   title: "Ria is our Happiness — Ria's Wedding Blog",
   description:
     "Childhood and Adulthood Memories. Capturing precious moments from childhood to adulthood to wedding.",
+  // Search engines ko is site ko index/follow karne se roko (non-searchable)
+  robots: {
+    index: false,
+    follow: false,
+    nocache: true,
+    googleBot: {
+      index: false,
+      follow: false,
+    },
+  },
 };
 
 export default function RootLayout({
