@@ -118,9 +118,9 @@ export default async function JourneyPage({
     <>
       <Navbar />
       <main className="bg-white">
-        <section className="relative z-[3] bg-white py-16">
+        <section className="relative z-[3] bg-white py-12 sm:py-16">
           <div className="mx-auto max-w-[1250px] px-6">
-            <div className="mb-14 text-center">
+            <div className="mb-10 text-center sm:mb-14">
               <h1 className="mx-auto max-w-[850px] text-center text-[clamp(1.3rem,2.4vw,1.9rem)] font-semibold leading-[1.3]">
                 {data.title}
               </h1>
@@ -160,7 +160,7 @@ export default async function JourneyPage({
               ))}
 
             {data.categories ? (
-              <div className="space-y-16">
+              <div className="space-y-12 sm:space-y-16">
                 {data.categories.map((cat) => (
                   <Reveal key={cat.name}>
                     <h2 className="mb-6 text-center text-[clamp(1.7rem,3vw,2.6rem)] font-semibold">

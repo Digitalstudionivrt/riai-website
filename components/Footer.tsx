@@ -4,8 +4,10 @@ export default function Footer() {
   return (
     <footer className="relative z-[3] bg-[#1d1e20] pb-8 pt-6 text-center text-[#e8e8e8]">
       <Reveal className="mx-auto max-w-[1100px] px-6">
-        <h2 className="mb-1 text-[2rem] text-white">Amazing Memories</h2>
-        <p className="mx-auto mb-0 max-w-[600px] text-[#fff]">
+        <h2 className="mb-1 text-[clamp(1.5rem,4vw,2rem)] text-white">
+          Amazing Memories
+        </h2>
+        <p className="mx-auto mb-0 max-w-[600px] px-4 text-[clamp(0.9rem,2.5vw,1rem)] text-[#fff]">
           Capturing precious moments from childhood to adulthood to wedding.
         </p>
 

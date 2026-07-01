@@ -49,7 +49,7 @@ export default function GalleryPage() {
     <>
       <Navbar />
       <main className="bg-white">
-        <section className="relative z-[3] bg-white py-16">
+        <section className="relative z-[3] bg-white py-12 sm:py-16">
           <Reveal className="mx-auto max-w-[1400px] px-6">
             <div className="mb-12 text-center">
               <h1 className="text-[clamp(2rem,4vw,3rem)] font-semibold">

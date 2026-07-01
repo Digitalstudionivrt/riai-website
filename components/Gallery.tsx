@@ -41,7 +41,7 @@ const btnClass =
 
 export default function Gallery() {
   return (
-    <section className="relative z-[3] bg-white py-16" id="gallery">
+    <section className="relative z-[3] bg-white py-12 sm:py-16" id="gallery">
       <div className="mx-auto max-w-[1100px] px-6">
         <Reveal className="mb-12 text-center">
           <h2 className="mb-0 text-[clamp(2rem,4vw,3rem)] font-semibold">
@@ -52,7 +52,7 @@ export default function Gallery() {
           </p>
         </Reveal>
 
-        <Reveal className="mx-auto grid max-w-[1000px] grid-cols-2 gap-10 max-[720px]:grid-cols-1">
+        <Reveal className="mx-auto grid max-w-[1000px] grid-cols-2 gap-5 max-[720px]:grid-cols-1 sm:gap-10">
           {photos.map((src, i) => (
             <div
               className="relative aspect-[4/5] overflow-hidden rounded-[2px] bg-[#f0f0f0]"

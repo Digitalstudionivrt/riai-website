@@ -15,17 +15,18 @@ export default function Navbar() {
 
   return (
     <nav className="sticky top-0 z-50 border-b border-hairline bg-white backdrop-blur-[10px]">
-      <div className="mx-auto flex h-[180px] max-w-[1100px] items-center justify-between px-6">
-        <Link href="/" className="font-lora text-[1.35rem] tracking-[0.02em]">
+      <div className="mx-auto flex h-20 max-w-[1100px] items-center justify-between px-4 sm:h-28 sm:px-6 md:h-[140px] lg:h-[180px]">
+        <Link href="/" className="font-lora tracking-[0.02em]">
           <Image
             src="/images/logo.png"
             alt="Ria is our Happiness"
             width={150}
             height={150}
             priority
+            className="h-12 w-auto sm:h-16 md:h-24 lg:h-[150px]"
           />
         </Link>
-        <ul className="flex list-none gap-8 text-[0.95rem] tracking-[0.08em] max-[720px]:gap-[1.2rem] max-[720px]:text-[0.8rem]">
+        <ul className="flex list-none items-center gap-4 text-[0.8rem] tracking-[0.08em] sm:gap-6 sm:text-[0.9rem] md:gap-8 md:text-[0.95rem]">
           {links.map((link) => {
             const active = pathname === link.href;
             return (

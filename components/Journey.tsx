@@ -9,7 +9,7 @@ export default function JourneySection() {
         <div className="flex flex-col">
           <Link
             href="/journey/rias-journey-from-childhood-to-adulthood-through-the-lens-of-happiness"
-            className="group relative block h-[360px] w-full cursor-pointer overflow-hidden"
+            className="group relative block h-[260px] w-full cursor-pointer overflow-hidden sm:h-[320px] md:h-[360px]"
           >
             <Image
               src="/images/childhood.png"
@@ -19,7 +19,7 @@ export default function JourneySection() {
               sizes="(max-width: 768px) 100vw, 50vw"
             />
           </Link>
-          <h2 className="mt-6 text-[26px] font-semibold leading-[1.3]">
+          <h2 className="mt-5 text-[clamp(1.25rem,3vw,26px)] font-semibold leading-[1.3] sm:mt-6">
             Ria&apos;s Journey: From Childhood to Adulthood Through the Lens of
             Happiness
           </h2>
@@ -34,7 +34,7 @@ export default function JourneySection() {
         <div className="flex flex-col">
           <Link
             href="/journey/rias-journey-from-engagement-to-wedding-day"
-            className="group relative block h-[360px] w-full cursor-pointer overflow-hidden"
+            className="group relative block h-[260px] w-full cursor-pointer overflow-hidden sm:h-[320px] md:h-[360px]"
           >
             <Image
               src="/images/wedding.png"
@@ -44,7 +44,7 @@ export default function JourneySection() {
               sizes="(max-width: 768px) 100vw, 50vw"
             />
           </Link>
-          <h2 className="mt-6 text-[26px] font-semibold leading-[1.3]">
+          <h2 className="mt-5 text-[clamp(1.25rem,3vw,26px)] font-semibold leading-[1.3] sm:mt-6">
             Ria&apos;s Journey: From Engagement to Wedding Day
           </h2>
           <p className="mt-[14px] text-[16px] leading-[1.3] text-[#444]">
